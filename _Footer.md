@@ -1,1 +1,1 @@
-&copy; [Peter Mwangi Njororge](https://github.com/PeterMwangiNjoroge)
+&copy; [Peter Mwangi Njoroge](https://github.com/PeterMwangiNjoroge)
